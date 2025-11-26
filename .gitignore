@@ -1,0 +1,28 @@
+# Vivado generated files and folders
+*.log
+*.jou
+*.str
+*.zip
+*.gz
+
+# Vivado database / cache
+/.Xil/
+/*.cache/
+/*.hw/
+/*.ip_user_files/
+/*.sim/
+/*.runs/
+/*.srcs/sources_1/bd/*/ip/*/*.xci.tmp/
+
+# Checkpoints & design runs
+*.dcp
+*.wdb
+
+# Temporary / local config
+*.lck
+*.tmp
+*.backup.*
+
+# Optional: ignore simulation waves, etc.
+*.wcfg
+*.xsim.dir/

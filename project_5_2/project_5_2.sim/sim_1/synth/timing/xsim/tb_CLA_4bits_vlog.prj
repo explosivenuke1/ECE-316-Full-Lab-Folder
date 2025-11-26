@@ -1,0 +1,7 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" \
+"tb_CLA_4bits_time_synth.v" \
+"../../../../../project_5_2.srcs/sim_1/new/tb_CLA_4bits.v" \
+
+# Do not sort compile order
+nosort
